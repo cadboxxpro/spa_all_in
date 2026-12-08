@@ -7,7 +7,8 @@
 <script src="https://unpkg.com/aframe-touch-inspector@1.1.2/dist/aframe-inspector.min.js"></script>
 <script src="https://unpkg.com/aframe-gltf-part-component/dist/aframe-gltf-part-component.min.js"></script> 
 <script src="https://cdn.jsdelivr.net/gh/n5ro/aframe-physics-system@v$npm_package_version/dist/aframe-physics-system.min.js"></script>
-<!--added comoponents and mouse control code to head-->    
+
+	<!--added comoponents and mouse control code to head-->    
     <script src="https://unpkg.com/super-hands/dist/super-hands.min.js"></script>
     <script src="https://cdn.jsdelivr.net/gh/c-frame/aframe-physics-system@v4.1.0/dist/aframe-physics-system.js"></script>
     <script src="https://unpkg.com/aframe-event-set-component@^4.1.1/dist/aframe-event-set-component.min.js"></script>
@@ -16,6 +17,7 @@
     <script src="https://unpkg.com/aframe-touch-inspector@1.1.2/dist/aframe-inspector.min.js"></!--script>
     <script src="https://unpkg.com/aframe-ground-component@0.0.4/dist/aframe-ground-component.min.js"></script>
     <!--may need extra components for exporter-->
+    <script src="https://unpkg.com/aframe-gltf-part-component/dist/aframe-gltf-part-component.min.js"></script> 
     <script src="aframe-gltf-exporter-component.min.js"></script>
     <!--start minecraft components-->
     <script src="https://unpkg.com/aframe-teleport-controls@0.2.x/dist/aframe-teleport-controls.min.js"></script>
@@ -56,8 +58,6 @@
     <script src="js/grab.js"></script>
     <script src="js/grab.min.js"></script>
     <script src="js/grab-lock.js"></script>
-    <script src="js/GLTFPart.js"></script>
-    <script src="js/Vartiste.js"></script>
 
     <script src="js/RegisteredAF.js"></script>
     <script src="js/manipulator.js"></script>
@@ -727,11 +727,27 @@ function cadCommand(commandId){
 // =====================================================
 
 // CREATE
-function createAddPart() { /* ADD PART CODE HERE */ }
-function createImport() { /* IMPORT CODE HERE */ }
-function createDraw() { /* DRAW CODE HERE */ }
-function createExtrude() { /* EXTRUDE CODE HERE */ }
-function createFinish() { /* FINISH CODE HERE */ }
+function createCube() {
+const scene = document.querySelector("a-scene");
+const cube = document.createElement("a-box");
+cube.setAttribute("color", "#FF9500");
+cube.setAttribute("height", "1.0");
+cube.setAttribute("width", "1.0");
+cube.setAttribute("depth", "1.0");
+cube.setAttribute("position", "0 0 0");
+scene.appendChild(cube);}
+function createSphere() { /* IMPORT CODE HERE */ }
+function createCylinder() {
+	const scene = document.querySelector("a-scene");
+const cylinder = document.createElement("a-cylinder");
+cylinder.setAttribute("color", "#FF9500");
+cylinder.setAttribute("height", "2");
+cylinder.setAttribute("radius", "0.75");
+cylinder.setAttribute("position", "3 1 0");
+scene.appendChild(cylinder);
+}
+function createCone() { /* EXTRUDE CODE HERE */ }
+function createTube() { /* FINISH CODE HERE */ }
 
 // EDIT
 function editMove() { /* MOVE CODE HERE */ }
