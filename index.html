@@ -333,9 +333,9 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
 
 <div id="commandSets">
   <div id="commandSetCreate1" class="commandSet" style="--menu-color:#d32f2f">
-    <button id="createcube" onclick="function('createCube')">CUBE</button>
+    <button id="createcube" onclick="cadCommand('createCube')">CUBE</button>
     <button id="createsphere" onclick="cadCommand('createSphere')">SPHERE</button>
-    <button id="createcylinder" onclick="function('createCylinder')">CYLINDER</button>
+    <button id="createcylinder" onclick="cadCommand('createCylinder')">CYLINDER</button>
     <button id="createcone" onclick="cadCommand('createCone')">CONE</button>
     <button id="createtube" onclick="cadCommand('createTube')">TUBE</button>
     <button id="createHome" class="home" onclick="showHome('createHome')">HOME</button>
@@ -715,11 +715,19 @@ function showHome(buttonId){
   console.log('HOME:', buttonId);
 }
 
-function cadCommand(commandId){
+function cadCommand(createCube){
   console.log('CADBOXX command:', commandId);
   // Add the CADBOXX action for this unique command ID here.
+	
 }
 
+function cadCommand(createCylinder){
+  console.log('CADBOXX command:', commandId);
+  // Add the CADBOXX action for this unique command ID here.
+	
+}
+
+	
 // =====================================================
 // CADBOXX COMMAND ACTIONS
 // Each command has its own function so you can edit it
