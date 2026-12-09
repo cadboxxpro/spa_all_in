@@ -3,83 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+<script src="https://aframe.io/releases/1.0.4/aframe.min.js"></script>
 <script src="https://unpkg.com/aframe-touch-inspector@1.1.2/dist/aframe-inspector.min.js"></script>
-<script src="https://unpkg.com/aframe-gltf-part-component/dist/aframe-gltf-part-component.min.js"></script> 
-<script src="https://cdn.jsdelivr.net/gh/n5ro/aframe-physics-system@v$npm_package_version/dist/aframe-physics-system.min.js"></script>
-
-	<!--added comoponents and mouse control code to head-->    
-    <script src="https://unpkg.com/super-hands/dist/super-hands.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/c-frame/aframe-physics-system@v4.1.0/dist/aframe-physics-system.js"></script>
-    <script src="https://unpkg.com/aframe-event-set-component@^4.1.1/dist/aframe-event-set-component.min.js"></script>
-    <script src="https://unpkg.com/aframe-physics-extras/dist/aframe-physics-extras.min.js"></script>
-    <script src="https://unpkg.com/aframe-environment-component@1.3.2/dist/aframe-environment-component.min.js"></script>
-    <script src="https://unpkg.com/aframe-touch-inspector@1.1.2/dist/aframe-inspector.min.js"></!--script>
-    <script src="https://unpkg.com/aframe-ground-component@0.0.4/dist/aframe-ground-component.min.js"></script>
-    <!--may need extra components for exporter-->
-    <script src="https://unpkg.com/aframe-gltf-part-component/dist/aframe-gltf-part-component.min.js"></script> 
-    <script src="aframe-gltf-exporter-component.min.js"></script>
-    <!--start minecraft components-->
-    <script src="https://unpkg.com/aframe-teleport-controls@0.2.x/dist/aframe-teleport-controls.min.js"></script>
-    <script src="https://unpkg.com/aframe-controller-cursor-component@0.2.x/dist/aframe-controller-cursor-component.min.js"></script>
-    <script src="https://rawgit.com/ngokevin/kframe/csstricks/scenes/aincraft/components/random-color.js"></script>
-    <script src="https://rawgit.com/ngokevin/kframe/csstricks/scenes/aincraft/components/snap.js"></script>
-    <script src="https://rawgit.com/ngokevin/kframe/csstricks/scenes/aincraft/components/intersection-spawn.js"></script>
-
-    <script src="https://unpkg.com/aframe-animation-component@3.2.1/dist/aframe-animation-component.min.js"></script>
-    <script src="https://unpkg.com/aframe-particle-system-component@1.0.x/dist/aframe-particle-system-component.min.js"></script>
-    <script src="https://unpkg.com/aframe-extras.ocean@%5E3.5.x/dist/aframe-extras.ocean.min.js"></script>
-    <script src="https://unpkg.com/aframe-gradient-sky@1.0.4/dist/gradientsky.min.js"></script>
-    <script src="https://unpkg.com/aframe-snapto-component/dist/aframe-snapto-component.js"></script>
-    
-    <script src="https://unpkg.com/aframe-layout-component@4.3.1/dist/aframe-layout-component.min.js"></script>
-    <script src="https://unpkg.com/aframe-orbit-controls@1.2.0/dist/aframe-orbit-controls.min.js"></script>
-    <script src="https://unpkg.com/aframe-datgui-component/dist/aframe-datgui-component.min.js"></script>
-    <script src="https://cdn.rawgit.com/gftruj/aframe-physics-spring/master/dist/aframe-spring.min.js"></script>
-    <script src="https://unpkg.com/aframe-spherical-controls-component/dist/aframe-spherical-controls-component.min.js"></script>
-    <script src="https://rawgit.com/chenzlabs/auto-detect-controllers/master/dist/aframe-auto-detect-controllers-component.min.js"></script>
-    <script src="https://unpkg.com/aframe-gltf-helpers@0.0.2/dist/aframe-gltf-helpers.min.js"></script>
-    <script src="https://rawgit.com/dbradleyfl/aframe-gridhelper/master/dist/aframe-gridhelper-component.min.js"></script>
-    <script src="https://rawgit.com/dbradleyfl/aframe-selectable-light-component/master/dist/aframe-selectable-light-component.min.js"></script>
-
-
-    <script src="js/aframe-extras.min.js"></script>
-    <script src="js/aframe-extras.controls.mih.js"></script>
-    <script src="js/aframe-extras.misc.js"></script>
-    <script src="js/aframe-extras.loaders.js"></script>
-    <script src="js/aframe-extras.pathfinding.js"></script>
-    <script src="js/aframe-extras.primitives.js"></script>
-    <script src="js/aframe-point-component.min.js"></script>
-    <script src="js/aframe-alongpath-component.min.js"></script>
-    <script src="js/aframe-layout-component.min.js"></script>
-    <script src="js/aframe-screenshot-component.min.js"></script>
-    <script src="js/aframe-gltfutils.min.js"></script>
-
-    <script src="js/grab.js"></script>
-    <script src="js/grab.min.js"></script>
-    <script src="js/grab-lock.js"></script>
-
-    <script src="js/RegisteredAF.js"></script>
-    <script src="js/manipulator.js"></script>
-    <script src="js/movement-controls.js"></script>
-    <script src="js/PointCloudPLY.js"></script>
-
-    <script src="js/aframe-drag-and-drop-component.min.js"></script>
-    <script src="js/aframe-crawling-cursor.min.js"></script>
-
-    <!--reaction components-->
-    <script src="reaction_components/clickable.js"></script>
-    <script src="reaction_components/draggable.js"></script>
-    <script src="reaction_components/drag-droppable.js"></script>
-    <script src="reaction_components/hoverable.js"></script>
-    <script src="reaction_components/stretchable.js"></script>
-    <script src="reaction_components/droppable.js"></script>
-    <script src="reaction_components/grabbable.js"></script>
-
-
-
-	
-	<style>
+<style>
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
 #cadboxxMenus{position:fixed;left:10px;bottom:175px;z-index:100000}
 #menuSelectors,.subMenu{display:flex;flex-direction:column;gap:3px}
@@ -95,211 +21,8 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
 #externalLinks a{width:78px;height:45px;padding:0;border:1px solid rgba(255,255,255,.35);border-radius:4px;background:rgba(45,45,45,.72);color:#ddd;font:bold 12px Arial,sans-serif;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.25)}
 #externalLinks a:hover{background:rgba(65,65,65,.82)}
 </style>
-
-	
-    <!--end-->
-    <script>
-        //color randomizer
-        AFRAME.registerComponent('color-randomizer', {
-            play: function () {
-                this.el.addEventListener('drag-drop', function (evt) {
-                    evt.detail.dropped.setAttribute('material', 'color',
-                        '#' + (Math.random() * 0xFFFFFF << 0).toString(16))
-                    // color randomizer credit: http://stackoverflow.com/questions/1484506/random-color-generator-in-javascript#comment6801353_5365036
-                })
-            }
-        })
-        // forward mouse and touch events to the super-hands entity
-        AFRAME.registerComponent('capture-mouse', {
-            init: function () {
-                this.eventRepeater = this.eventRepeater.bind(this)
-                this.el.sceneEl.addEventListener('loaded', () => {
-                    this.el.sceneEl.canvas.addEventListener('mousedown', this.eventRepeater)
-                    this.el.sceneEl.canvas.addEventListener('mouseup', this.eventRepeater)
-                    this.el.sceneEl.canvas.addEventListener('touchstart', this.eventRepeater)
-                    this.el.sceneEl.canvas.addEventListener('touchmove', this.eventRepeater)
-                    this.el.sceneEl.canvas.addEventListener('touchend', this.eventRepeater)
-                }, { once: true })
-            },
-            eventRepeater: function (evt) {
-                if (evt.type.startsWith('touch')) {
-                    evt.preventDefault()
-                    // avoid repeating touchmove because it interferes with look-controls
-                    if (evt.type === 'touchmove') { return }
-                }
-                this.el.emit(evt.type, evt.detail)
-            }
-        })
-    </script>
-
-    <script type="text/javascript">
-        if (window.AFRAME == null) {
-            console.error("aframe not found, please import it before this component.")
-        }
-
-        AFRAME.registerSystem("track-cursor", {
-            init: function () {
-                this.el.setAttribute("cursor", { rayOrigin: "mouse" });
-            }
-        });
-
-        AFRAME.registerComponent("track-cursor", {
-            init: function () {
-                this.el.addEventListener("mousedown", e => {
-                    if (this.el.is("cursor-hovered")) {
-                        this.el.sceneEl.camera.el.setAttribute("look-controls", {
-                            enabled: false
-                        });
-                        this.el.addState("dragging");
-                    }
-                })
-                this.el.addEventListener("click", e => {
-                    if (this.el.is("dragging")) {
-                        this.el.sceneEl.camera.el.setAttribute("look-controls", {
-                            enabled: true
-                        });
-                        this.el.removeState("dragging");
-                    }
-                })
-            },
-        });
-
-        AFRAME.registerComponent("dragndrop", {
-            dependencies: ["track-cursor"],
-            init: function () {
-                this.range = 0;
-                this.dist = 0;
-
-                this.el.addEventListener("stateadded", e => {
-                    if (e.detail == "dragging") {
-                        this.range = 0;
-                        this.dist = this.el.object3D.position
-                            .clone()
-                            .sub(this.el.sceneEl.camera.el.object3D.position)
-                            .length();
-                    }
-                })
-
-                this.direction = new AFRAME.THREE.Vector3();
-                this.target = new AFRAME.THREE.Vector3();
-                document.addEventListener("wheel", e => {
-                    if (e.deltaY < 0) {
-                        this.range += 0.1;
-                    } else {
-                        this.range -= 0.1;
-                    }
-                });
-            },
-            updateDirection: function () {
-                this.direction.copy(this.el.sceneEl.getAttribute("raycaster").direction);
-            },
-            updateTarget: function () {
-                let camera = this.el.sceneEl.camera.el
-                this.target.copy(
-                    camera.object3D.position
-                        .clone()
-                        .add(this.direction.clone().multiplyScalar(this.dist + this.range))
-                );
-            },
-            tick: function () {
-                if (this.el.is("dragging")) {
-                    this.updateDirection();
-                    this.updateTarget();
-                    this.el.object3D.position.copy(this.target);
-                }
-            }
-        });
-    </script>
-
-    <script>
-        AFRAME.registerComponent('click-impulse', {
-            init: function () {
-                var el = this.el;
-
-                el.addEventListener('click', function () {
-                    el.body.applyImpulse(
-                        /* impulse */
-                        new CANNON.Vec3(
-                            THREE.Math.randInt(-20, 20),
-                            THREE.Math.randInt(-20, 20),
-                            THREE.Math.randInt(-20, 20)
-                        ),
-                                                                                                                                    /* world position */ new CANNON.Vec3().copy(el.getDOMAttribute('position'))
-                    );
-                });
-
-            }
-        });
-
-        // forward mouse and touch events to the super-hands entity
-        AFRAME.registerComponent('capture-mouse', {
-            init: function () {
-                this.eventRepeater = this.eventRepeater.bind(this)
-                this.el.sceneEl.addEventListener('loaded', () => {
-                    this.el.sceneEl.canvas.addEventListener('mousedown', this.eventRepeater)
-                    this.el.sceneEl.canvas.addEventListener('mouseup', this.eventRepeater)
-                    this.el.sceneEl.canvas.addEventListener('touchstart', this.eventRepeater)
-                    this.el.sceneEl.canvas.addEventListener('touchmove', this.eventRepeater)
-                    this.el.sceneEl.canvas.addEventListener('touchend', this.eventRepeater)
-                }, { once: true })
-            },
-            eventRepeater: function (evt) {
-                if (evt.type.startsWith('touch')) {
-                    evt.preventDefault()
-                    // avoid repeating touchmove because it interferes with look-controls
-                    if (evt.type === 'touchmove') { return }
-                }
-                this.el.emit(evt.type, evt.detail)
-            }
-        })
-    </script>
-
-    <style>
-        a-scene {
-            height: 100%;
-            width: 100%;
-            margin-bottom: 0;
-            margin-top: 0;
-        }
-    </style>
-
-    <link rel="stylesheet" type="text/css" href="aframe.css">
-
-    <!--style>
-        .button:hover {
-            background-color: #fff;
-            color: #e43b5e;
-        }
-
-        .button {
-            background-color: blue;
-            border-radius: 8px;
-            border: none;
-            color: #fff;
-            cursor: pointer;
-            display: inline-block;
-            font-size: 12px;
-            height: 34px;
-            margin-top: 5px;
-            margin-left: 5px;
-            outline: none;
-            position: relative;
-            width: 120px;
-            z-index: 999;
-        }
-
-        #container {
-            position: absolute;
-            width: 100%;
-            display: flex;
-            justify-content: center;
-        }
-</style-->
-	
 </head>
 <body>
-
-	
 <div id="cadboxxMenus">
   <div id="menuSelectors">
     <button id="menuCreate" style="background:#d32f2f" onclick="showSubMenu('subCreate')">CREATE</button>
@@ -307,176 +30,55 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
     <button id="menuConstrain" style="background:#388e3c" onclick="showSubMenu('subConstrain')">CONSTRAIN</button>
     <button id="menuAssembly" style="background:#7b1fa2" onclick="showSubMenu('subAssembly')">ASSEMBLY</button>
     <button id="menuView" style="background:#f57c00" onclick="showSubMenu('subView')">VIEW</button>
-    <button id="menuMotion" style="background:#00838f" onclick="showSubMenu('subSimulate')">SIMULATE</button>
+    <button id="menuSimulate" style="background:#00838f" onclick="showSubMenu('subSimulate')">SIMULATE</button>
   </div>
   <div id="subMenus">
     <div id="subCreate" class="subMenu" style="--menu-color:#d32f2f">
-      <button onclick="showCommandSet('commandSetCreate1')">CREATE 1</button><button onclick="showCommandSet('commandSetCreate2')">CREATE 2</button><button onclick="showCommandSet('commandSetCreate3')">CREATE 3</button><button onclick="showCommandSet('commandSetCreate4')">CREATE 4</button><button onclick="showCommandSet('commandSetCreate5')">CREATE 5</button><button onclick="showCommandSet('commandSetCreate6')">CREATE 6</button>
+      <button onclick="showCommandSet('commandSetCreate')">CREATE 1</button><button onclick="showCommandSet('commandSetEdit')">CREATE 2</button><button onclick="showCommandSet('commandSetConstrain')">CREATE 3</button><button onclick="showCommandSet('commandSetAssembly')">CREATE 4</button><button onclick="showCommandSet('commandSetView')">CREATE 5</button><button onclick="showCommandSet('commandSetSimulate')">CREATE 6</button>
     </div>
     <div id="subEdit" class="subMenu" style="--menu-color:#1976d2">
-      <button onclick="showCommandSet('commandSetEdit1')">EDIT 1</button><button onclick="showCommandSet('commandSetEdit2')">EDIT 2</button><button onclick="showCommandSet('commandSetEdit3')">EDIT 3</button><button onclick="showCommandSet('commandSetEdit4')">EDIT 4</button><button onclick="showCommandSet('commandSetEsdit5')">EDIT 5</button><button onclick="showCommandSet('commandSetEdit6')">EDIT 6</button>
+      <button onclick="showCommandSet('commandSetCreate')">EDIT 1</button><button onclick="showCommandSet('commandSetEdit')">EDIT 2</button><button onclick="showCommandSet('commandSetConstrain')">EDIT 3</button><button onclick="showCommandSet('commandSetAssembly')">EDIT 4</button><button onclick="showCommandSet('commandSetView')">EDIT 5</button><button onclick="showCommandSet('commandSetSimulate')">EDIT 6</button>
     </div>
     <div id="subConstrain" class="subMenu" style="--menu-color:#388e3c">
-      <button onclick="showCommandSet('commandSetConstrain1')">CONSTRAIN 1</button><button onclick="showCommandSet('commandSetConstrain2')">CONSTRAIN 2</button><button onclick="showCommandSet('commandSetConstrain3')">CONSTRAIN 3</button><button onclick="showCommandSet('commandSetConstrain4')">CONSTRAIN 4</button><button onclick="showCommandSet('commandSetConstrain5')">CONSTRAIN 5</button><button onclick="showCommandSet('commandSetConstrain6')">CONSTRAIN 6</button>
+      <button onclick="showCommandSet('commandSetCreate')">CONSTRAIN 1</button><button onclick="showCommandSet('commandSetEdit')">CONSTRAIN 2</button><button onclick="showCommandSet('commandSetConstrain')">CONSTRAIN 3</button><button onclick="showCommandSet('commandSetAssembly')">CONSTRAIN 4</button><button onclick="showCommandSet('commandSetView')">CONSTRAIN 5</button><button onclick="showCommandSet('commandSetSimulate')">CONSTRAIN 6</button>
     </div>
     <div id="subAssembly" class="subMenu" style="--menu-color:#7b1fa2">
-      <button onclick="showCommandSet('commandSetAssembly1')">ASSEMBLY 1</button><button onclick="showCommandSet('commandSetAssembly2')">ASSEMBLY 2</button><button onclick="showCommandSet('commandSetAssembly3')">ASSEMBLY 3</button><button onclick="showCommandSet('commandSetAssembly4')">ASSEMBLY 4</button><button onclick="showCommandSet('commandSetAssembly5')">ASSEMBLY 5</button><button onclick="showCommandSet('commandSetAssembly6')">ASSEMBLY 6</button>
+      <button onclick="showCommandSet('commandSetCreate')">ASSEMBLY 1</button><button onclick="showCommandSet('commandSetEdit')">ASSEMBLY 2</button><button onclick="showCommandSet('commandSetConstrain')">ASSEMBLY 3</button><button onclick="showCommandSet('commandSetAssembly')">ASSEMBLY 4</button><button onclick="showCommandSet('commandSetView')">ASSEMBLY 5</button><button onclick="showCommandSet('commandSetSimulate')">ASSEMBLY 6</button>
     </div>
     <div id="subView" class="subMenu" style="--menu-color:#f57c00">
-      <button onclick="showCommandSet('commandSetView1')">VIEW 1</button><button onclick="showCommandSet('commandSetView2')">VIEW 2</button><button onclick="showCommandSet('commandSetView3')">VIEW 3</button><button onclick="showCommandSet('commandSetView4')">VIEW 4</button><button onclick="showCommandSet('commandSetView5')">VIEW 5</button><button onclick="showCommandSet('commandSetView6')">VIEW 6</button>
+      <button onclick="showCommandSet('commandSetCreate')">VIEW 1</button><button onclick="showCommandSet('commandSetEdit')">VIEW 2</button><button onclick="showCommandSet('commandSetConstrain')">VIEW 3</button><button onclick="showCommandSet('commandSetAssembly')">VIEW 4</button><button onclick="showCommandSet('commandSetView')">VIEW 5</button><button onclick="showCommandSet('commandSetSimulate')">VIEW 6</button>
     </div>
-    <div id="subMotion" class="subMenu" style="--menu-color:#00838f">
-      <button onclick="showCommandSet('commandSetMotion1')">MOTION 1</button><button onclick="showCommandSet('commandSetMotion2')">MOTION 2</button><button onclick="showCommandSet('commandSetMotion3')">MOTION 3</button><button onclick="showCommandSet('commandSetMotion4')">MOTION 4</button><button onclick="showCommandSet('commandSetMotion5')">MOTION 5</button><button onclick="showCommandSet('commandSetMotion6')">MOTION 6</button>
+    <div id="subSimulate" class="subMenu" style="--menu-color:#00838f">
+      <button onclick="showCommandSet('commandSetCreate')">SIMULATE 1</button><button onclick="showCommandSet('commandSetEdit')">SIMULATE 2</button><button onclick="showCommandSet('commandSetConstrain')">SIMULATE 3</button><button onclick="showCommandSet('commandSetAssembly')">SIMULATE 4</button><button onclick="showCommandSet('commandSetView')">SIMULATE 5</button><button onclick="showCommandSet('commandSetSimulate')">SIMULATE 6</button>
     </div>
   </div>
 </div>
 
 <div id="commandSets">
-  <div id="commandSetCreate1" class="commandSet" style="--menu-color:#d32f2f">
-    <button id="createcube" onclick="cadCommand('createCube')">CUBE</button>
-    <button id="createsphere" onclick="cadCommand('createSphere')">SPHERE</button>
-    <button id="createcylinder" onclick="cadCommand('createCylinder')">CYLINDER</button>
-    <button id="createcone" onclick="cadCommand('createCone')">CONE</button>
-    <button id="createtube" onclick="cadCommand('createTube')">TUBE</button>
-    <button id="createHome" class="home" onclick="showHome('createHome')">HOME</button>
-  </div>
-  <div id="commandSetCreate2" class="commandSet" style="--menu-color:#d32f2f">
-    <button id="create" onclick="cadCommand('create')">cmd 6</button>
-    <button id="create" onclick="cadCommand('create')">cmd 7</button>
-    <button id="create" onclick="cadCommand('create')">cmd 8</button>
-    <button id="create" onclick="cadCommand('create')">cmd 9</button>
-    <button id="create" onclick="cadCommand('create')">cmd 10</button>
-    <button id="createHome" class="home" onclick="showHome('createHome')">HOME</button>
-  </div>
-  <div id="commandSetCreate3" class="commandSet" style="--menu-color:#d32f2f">
-    <button id="create" onclick="cadCommand('create')">cmd 11</button>
-    <button id="create" onclick="cadCommand('create')">cmd 12</button>
-    <button id="create" onclick="cadCommand('create')">cmd 13</button>
-    <button id="create" onclick="cadCommand('create')">cmd 14</button>
-    <button id="create" onclick="cadCommand('create')">cmd 15</button>
-    <button id="createHome" class="home" onclick="showHome('createHome')">HOME</button>
-  </div>
-  <div id="commandSetCreate4" class="commandSet" style="--menu-color:#d32f2f">
-    <button id="create" onclick="cadCommand('create')">cmd 16</button>
-    <button id="create" onclick="cadCommand('create')">cmd 17</button>
-    <button id="create" onclick="cadCommand('create')">cmd 18</button>
-    <button id="create" onclick="cadCommand('create')">cmd 19</button>
-    <button id="create" onclick="cadCommand('create')">cmd 20</button>
-    <button id="createHome" class="home" onclick="showHome('createHome')">HOME</button>
-  </div>
-  <div id="commandSetCreate5" class="commandSet" style="--menu-color:#d32f2f">
-    <button id="create" onclick="cadCommand('create')">cmd 21</button>
-    <button id="create" onclick="cadCommand('create')">cmd 22</button>
-    <button id="create" onclick="cadCommand('create')">cmd 23</button>
-    <button id="create" onclick="cadCommand('create')">cmd 24</button>
-    <button id="create" onclick="cadCommand('create')">cmd 25</button>
-    <button id="createHome" class="home" onclick="showHome('createHome')">HOME</button>
-  </div>
-   <div id="commandSetCreate6" class="commandSet" style="--menu-color:#d32f2f">
-    <button id="create" onclick="cadCommand('create')">cmd 26</button>
-    <button id="create" onclick="cadCommand('create')">cmd 27</button>
-    <button id="create" onclick="cadCommand('create')">cmd 28</button>
-    <button id="create" onclick="cadCommand('create')">cmd 29</button>
-    <button id="create" onclick="cadCommand('create')">cmd 30</button>
+  <div id="commandSetCreate" class="commandSet" style="--menu-color:#d32f2f">
+    <button id="createAddPart" onclick="cadCommand('createAddPart')">ADD PART</button>
+    <button id="createImport" onclick="cadCommand('createImport')">IMPORT</button>
+    <button id="createDraw" onclick="cadCommand('createDraw')">DRAW</button>
+    <button id="createExtrude" onclick="cadCommand('createExtrude')">EXTRUDE</button>
+    <button id="createFinish" onclick="cadCommand('createFinish')">FINISH</button>
     <button id="createHome" class="home" onclick="showHome('createHome')">HOME</button>
   </div>
 
+  <div id="commandSetEdit" class="commandSet" style="--menu-color:#1976d2">
+    <button id="editMove" onclick="cadCommand('editMove')">MOVE</button>
+    <button id="editRotate" onclick="cadCommand('editRotate')">ROTATE</button>
+    <button id="editScale" onclick="cadCommand('editScale')">SCALE</button>
+    <button id="editDelete" onclick="cadCommand('editDelete')">DELETE</button>
+    <button id="editProperties" onclick="cadCommand('editProperties')">PROPERTIES</button>
+    <button id="editHome" class="home" onclick="showHome('editHome')">HOME</button>
+  </div>
 
-  <div id="commandSetEdit1" class="commandSet" style="--menu-color:#1976d2">
-    <button id="edit" onclick="cadCommand('edit')">cmd 1</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 2</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 3</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 4</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 5</button>
-    <button id="editHome" class="home" onclick="showHome('editHome')">HOME</button>
-  </div>
-  <div id="commandSetEdit2" class="commandSet" style="--menu-color:#1976d2">
-    <button id="edit" onclick="cadCommand('edit')">cmd 6</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 7</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 8</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 9</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 10</button>
-    <button id="editHome" class="home" onclick="showHome('editHome')">HOME</button>
-  </div>
-  <div id="commandSetEdit3" class="commandSet" style="--menu-color:#1976d2">
-    <button id="edit" onclick="cadCommand('edit')">cmd 11</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 12</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 13</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 14</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 15</button>
-    <button id="editHome" class="home" onclick="showHome('editHome')">HOME</button>
-  </div>
-  <div id="commandSetEdit4" class="commandSet" style="--menu-color:#1976d2">
-    <button id="edit" onclick="cadCommand('edit')">cmd 16</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 17</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 18</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 19</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 20</button>
-    <button id="editHome" class="home" onclick="showHome('editHome')">HOME</button>
-  </div>
-  <div id="commandSetEdit5" class="commandSet" style="--menu-color:#1976d2">
-    <button id="edit" onclick="cadCommand('edit')">cmd 21</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 22</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 23</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 24</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 25</button>
-    <button id="editHome" class="home" onclick="showHome('editHome')">HOME</button>
-  </div>
-  <div id="commandSetEdit6" class="commandSet" style="--menu-color:#1976d2">
-    <button id="edit" onclick="cadCommand('edit')">cmd 26</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 27</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 28</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 29</button>
-    <button id="edit" onclick="cadCommand('edit')">cmd 30</button>
-    <button id="editHome" class="home" onclick="showHome('editHome')">HOME</button>
-  </div>
-	
-  <div id="commandSetConstrain1" class="commandSet" style="--menu-color:#388e3c">
+  <div id="commandSetConstrain" class="commandSet" style="--menu-color:#388e3c">
     <button id="constrainAlign" onclick="cadCommand('constrainAlign')">ALIGN</button>
     <button id="constrainHinge" onclick="cadCommand('constrainHinge')">HINGE</button>
     <button id="constrainSlider" onclick="cadCommand('constrainSlider')">SLIDER</button>
     <button id="constrainFix" onclick="cadCommand('constrainFix')">FIX</button>
     <button id="constrainDistance" onclick="cadCommand('constrainDistance')">DISTANCE</button>
-    <button id="constrainHome" class="home" onclick="showHome('constrainHome')">HOME</button>
-  </div>
-  <div id="commandSetConstrain2" class="commandSet" style="--menu-color:#388e3c">
-    <button id="constrainAlign" onclick="cadCommand('constrainAlign')">ALIGN2</button>
-    <button id="constrainHinge" onclick="cadCommand('constrainHinge')">HINGE2</button>
-    <button id="constrainSlider" onclick="cadCommand('constrainSlider')">SLIDER2</button>
-    <button id="constrainFix" onclick="cadCommand('constrainFix')">FIX2</button>
-    <button id="constrainDistance" onclick="cadCommand('constrainDistance')">DISTANCE2</button>
-    <button id="constrainHome" class="home" onclick="showHome('constrainHome')">HOME</button>
-  </div>
-    <div id="commandSetConstrain3" class="commandSet" style="--menu-color:#388e3c">
-    <button id="constrainAlign" onclick="cadCommand('constrainAlign')">ALIGN3</button>
-    <button id="constrainHinge" onclick="cadCommand('constrainHinge')">HINGE3</button>
-    <button id="constrainSlider" onclick="cadCommand('constrainSlider')">SLIDER3</button>
-    <button id="constrainFix" onclick="cadCommand('constrainFix')">FIX3</button>
-    <button id="constrainDistance" onclick="cadCommand('constrainDistance')">DISTANCE3</button>
-    <button id="constrainHome" class="home" onclick="showHome('constrainHome')">HOME</button>
-  </div>
-  <div id="commandSetConstrain4" class="commandSet" style="--menu-color:#388e3c">
-    <button id="constrainAlign" onclick="cadCommand('constrainAlign')">ALIGN4</button>
-    <button id="constrainHinge" onclick="cadCommand('constrainHinge')">HINGE4</button>
-    <button id="constrainSlider" onclick="cadCommand('constrainSlider')">SLIDER4</button>
-    <button id="constrainFix" onclick="cadCommand('constrainFix')">FIX4</button>
-    <button id="constrainDistance" onclick="cadCommand('constrainDistance')">DISTANCE4</button>
-    <button id="constrainHome" class="home" onclick="showHome('constrainHome')">HOME</button>
-  </div>
-    <div id="commandSetConstrain1" class="commandSet" style="--menu-color:#388e3c">
-    <button id="constrainAlign" onclick="cadCommand('constrainAlign')">ALIGN</button>
-    <button id="constrainHinge" onclick="cadCommand('constrainHinge')">HINGE5</button>
-    <button id="constrainSlider" onclick="cadCommand('constrainSlider')">SLIDER5</button>
-    <button id="constrainFix" onclick="cadCommand('constrainFix')">FIX5</button>
-    <button id="constrainDistance" onclick="cadCommand('constrainDistance')">DISTANCE5</button>
-    <button id="constrainHome" class="home" onclick="showHome('constrainHome')">HOME</button>
-  </div>
-  <div id="commandSetConstrain6" class="commandSet" style="--menu-color:#388e3c">
-    <button id="constrainAlign" onclick="cadCommand('constrainAlign')">ALIGN6</button>
-    <button id="constrainHinge" onclick="cadCommand('constrainHinge')">HINGE6</button>
-    <button id="constrainSlider" onclick="cadCommand('constrainSlider')">SLIDER6</button>
-    <button id="constrainFix" onclick="cadCommand('constrainFix')">FIX6</button>
-    <button id="constrainDistance" onclick="cadCommand('constrainDistance')">DISTANCE6</button>
     <button id="constrainHome" class="home" onclick="showHome('constrainHome')">HOME</button>
   </div>
 
@@ -489,52 +91,15 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
     <button id="assemblyHome" class="home" onclick="showHome('assemblyHome')">HOME</button>
   </div>
 
-  <div id="commandSetStudio1" class="commandSet" style="--menu-color:#f57c00">
-    <button id="Studio1" onclick="cadCommand('studio')">STUDIO 1</button>
-    <button id="Studio2" onclick="cadCommand('studio')">STUDIO 2</button>
-    <button id="Studio3" onclick="cadCommand('studio')">STUDIO 3</button>
-    <button id="Studio4" onclick="cadCommand('studio')">STUDIO 4</button>
-    <button id="Studio5" onclick="cadCommand('studio')">STUDIO 5</button>
-    <button id="viewHome" class="home" onclick="showHome('viewHome')">HOME</button>
-  </div>
-   <div id="commandSetStudio2" class="commandSet" style="--menu-color:#f57c00">
-    <button id="Studio6" onclick="cadCommand('studio')">STUDIO 6</button>
-    <button id="Studio7" onclick="cadCommand('studio')">STUDIO 7</button>
-    <button id="Studio8" onclick="cadCommand('studio')">STUDIO 8</button>
-    <button id="Studio9" onclick="cadCommand('studio')">STUDIO 9</button>
-    <button id="Studio10" onclick="cadCommand('studio')">STUDIO 10</button>
-    <button id="viewHome" class="home" onclick="showHome('viewHome')">HOME</button>
-  </div>
-   <div id="commandSetStudio3" class="commandSet" style="--menu-color:#f57c00">
-    <button id="Studio11" onclick="cadCommand('studio')">STUDIO 11</button>
-    <button id="Studio12" onclick="cadCommand('studio')">STUDIO 12</button>
-    <button id="Studio13" onclick="cadCommand('studio')">STUDIO 13</button>
-    <button id="Studio14" onclick="cadCommand('studio')">STUDIO 14</button>
-    <button id="Studio15" onclick="cadCommand('studio')">STUDIO 15</button>
-    <button id="viewHome" class="home" onclick="showHome('viewHome')">HOME</button>
-  </div>
-   <div id="commandSetStudio4" class="commandSet" style="--menu-1color:#f57c00">
-    <button id="Studio16" onclick="cadCommand('studio')">STUDIO 16</button>
-    <button id="Studio17" onclick="cadCommand('studio')">STUDIO 17</button>
-    <button id="Studio18" onclick="cadCommand('studio')">STUDIO 18</button>
-    <button id="Studio19" onclick="cadCommand('studio')">STUDIO 19</button>
-    <button id="Studio20" onclick="cadCommand('studio')">STUDIO 20</button>
-    <button id="viewHome" class="home" onclick="showHome('viewHome')">HOME</button>
-  </div>
-	
-
-
-	
-  <div id="commandSetStudio1" class="commandSet" style="--menu-color:#f57c00">
-    <button id="Studio" onclick="cadCommand('studio')">STUDIO 6</button>
-    <button id="Studio" onclick="cadCommand('studio')">STUDIO 7</button>
-    <button id="Studio" onclick="cadCommand('studio')">STUDIO 8</button>
-    <button id="Studio" onclick="cadCommand('studio')">STUDIO 8</button>
-    <button id="Studio" onclick="cadCommand('studio')">STUDIO 9</button>
+  <div id="commandSetView" class="commandSet" style="--menu-color:#f57c00">
+    <button id="viewFront" onclick="cadCommand('viewFront')">FRONT</button>
+    <button id="viewTop" onclick="cadCommand('viewTop')">TOP</button>
+    <button id="viewSide" onclick="cadCommand('viewSide')">SIDE</button>
+    <button id="viewFit" onclick="cadCommand('viewFit')">FIT</button>
+    <button id="viewSection" onclick="cadCommand('viewSection')">SECTION</button>
     <button id="viewHome" class="home" onclick="showHome('viewHome')">HOME</button>
   </div>
 
-	
   <div id="commandSetSimulate" class="commandSet" style="--menu-color:#00838f">
     <button id="simulateGravity" onclick="cadCommand('simulateGravity')">GRAVITY</button>
     <button id="simulatePhysics" onclick="cadCommand('simulatePhysics')">PHYSICS</button>
@@ -552,13 +117,9 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
    <a id="externalLink4" href="https://coinbase.com" target="_blank" rel="noopener noreferrer">Coinbase</a>
   
 </div>
-<a-scene debug="true" stats="false" loading-screen="enabled:false" physics="gravity:-10;restitution:0.5;friction:0.2" >
-	<a-assets>
-		<a-asset-item id="assytemplatesrc" src="assytemplate.gltf" ></a-asset-item>
-    
-	</a-assets>
-	
-	<a-gltf-model id="ground" src="models/ground.glb" position="0 0 0" rotation="0 0 0" scale="1 1 1" opacity="0.2" static-body ></a-gltf-model>
+<a-scene debug="true" stats="true" loading-screen="enabled:false">
+
+	<a-gltf-model id="ground" src="https://cdn.glitch.global/2a3af8bb-e7b2-4e50-8ce2-68e3e8cf4538/coloredfloor.glb?v=1683611162825" static-body></a-gltf-model>
 
         <a-entity id="planeboxxx" position="0 0 0" scale="1 1 1">
             <a-entity id="planeboxx" position="0 0 0">
@@ -651,25 +212,11 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
             </a-entity>
         </a-entity>
 
-<a-entity id="floor" gltf-model="#" position="0 0 0" rotation="0 0 0" scale="1 1 1" static-body ></a-entity>
- 
+
+  <a-entity id="box1" geometry="primitive:box" material="color:#4cc3d9" position="-1 1 -4"></a-entity>
+  <a-entity id="box2" geometry="primitive:box" material="color:#ef2d5e" position="1 1 -4"></a-entity>
+  <a-plane rotation="-90 0 0" width="20" height="20" color="#777"></a-plane>
   <a-sky color="#65a9e8"></a-sky>
-	  
-<a-entity gltf-part="src: #office; part: chair" material="color: black" position="0 0 -1"></a-entity>
-    <a-entity gltf-part="src: #assy3; part: drawer1" position="0 0 0"  ></a-entity>
-    <a-entity gltf-part="src: #assy3; part: drawer2" position="0 0 0"></a-entity>
-    <a-entity gltf-part="src: #assy3; part: drawer3" position="0 0 0"></a-entity>
-  <!--ANIOMATIKONS-->
-		<a-entity animation="property: position"
-		  animation="property: position"
-		  animation="property: rotation"
-          animation__d2="property: position"
-          animation__color="property: material.color"></a-entity>
-
-
-	
-
-	<a-entity light type="hemisphere" color="white" intensity="1.0" position="0 0 0" ></a-entity>
 </a-scene>
 
 
@@ -715,19 +262,11 @@ function showHome(buttonId){
   console.log('HOME:', buttonId);
 }
 
-function cadCommand(createCube){
+function cadCommand(commandId){
   console.log('CADBOXX command:', commandId);
   // Add the CADBOXX action for this unique command ID here.
-	
 }
 
-function cadCommand(createCylinder){
-  console.log('CADBOXX command:', commandId);
-  // Add the CADBOXX action for this unique command ID here.
-	
-}
-
-	
 // =====================================================
 // CADBOXX COMMAND ACTIONS
 // Each command has its own function so you can edit it
@@ -735,27 +274,11 @@ function cadCommand(createCylinder){
 // =====================================================
 
 // CREATE
-function createCube() {
-const scene = document.querySelector("a-scene");
-const cube = document.createElement("a-box");
-cube.setAttribute("color", "#FF9500");
-cube.setAttribute("height", "1.0");
-cube.setAttribute("width", "1.0");
-cube.setAttribute("depth", "1.0");
-cube.setAttribute("position", "0 0 0");
-scene.appendChild(cube);}
-function createSphere() { /* IMPORT CODE HERE */ }
-function createCylinder() {
-	const scene = document.querySelector("a-scene");
-const cylinder = document.createElement("a-cylinder");
-cylinder.setAttribute("color", "#FF9500");
-cylinder.setAttribute("height", "2");
-cylinder.setAttribute("radius", "0.75");
-cylinder.setAttribute("position", "3 1 0");
-scene.appendChild(cylinder);
-}
-function createCone() { /* EXTRUDE CODE HERE */ }
-function createTube() { /* FINISH CODE HERE */ }
+function createAddPart() { /* ADD PART CODE HERE */ }
+function createImport() { /* IMPORT CODE HERE */ }
+function createDraw() { /* DRAW CODE HERE */ }
+function createExtrude() { /* EXTRUDE CODE HERE */ }
+function createFinish() { /* FINISH CODE HERE */ }
 
 // EDIT
 function editMove() { /* MOVE CODE HERE */ }
@@ -803,5 +326,4 @@ we need some entity selectors here
 
 
 </body>
-</html>
 </html>
