@@ -379,9 +379,228 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
    <a id="externalLink4" href="https://coinbase.com" target="_blank" rel="noopener noreferrer">Coinbase</a>
   
 </div>
-<a-scene debug="true" stats="true" loading-screen="enabled:false">
+<!--a-scene debug="true" stats="true" loading-screen="enabled:false"-->
 
-	<a-gltf-model id="ground" src="https://cdn.glitch.global/2a3af8bb-e7b2-4e50-8ce2-68e3e8cf4538/coloredfloor.glb?v=1683611162825" static-body></a-gltf-model>
+
+	
+<!--scenw-->
+<a-scene debug="true" stats="true" loading-screen="enabled:false" physics="gravity:-10;restitution:0.5;friction:0.2" >
+
+	<a-assets>
+		<a-mixin id="cubed" geometry="primitive: box; width: 1.0; height: 1.0; depth: 1.0"
+                                 hoverable grabbable stretchable draggable droppable clickable
+                                 dynamic-body shadow>
+                        </a-mixin>
+                        <a-mixin id="cyll" geometry="primitive: cylinder; radius: 0.5; height: 1.0"
+                                 hoverable grabbable stretchable draggable droppable clickable
+                                 dynamic-body shadow>
+                        </a-mixin>
+                        <a-mixin id="sphh" geometry="primitive: sphere; radius: 0.5"
+                                 hoverable grabbable stretchable draggable droppable clickable
+                                 dynamic-body shadow>
+                        </a-mixin>
+                        <a-mixin id="octt" geometry="primitive: octahedron; radius: 0.5"
+                                 hoverable grabbable stretchable draggable droppable clickable
+                                 dynamic-body shadow>
+                        </a-mixin>
+                        <a-mixin id="dodd" geometry="primitive: dodecahedron; radius: 0.5"
+                                 hoverable grabbable stretchable draggable droppable clickable
+                                 dynamic-body shadow>
+                        </a-mixin>
+                        <a-mixin id="tett" geometry="primitive: tetrahedron; radius: 0.5"
+                                 hoverable grabbable stretchable draggable droppable clickable
+                                 dynamic-body shadow>
+                        </a-mixin>
+                        <a-mixin id="tria" geometry="primitive: triangle" material="side: double"
+                                 hoverable grabbable stretchable draggable droppable clickable
+                                 dynamic-body shadow>
+                        </a-mixin>
+                        <a-mixin id="toru" geometry="primitive: torus; radius: .5; radiusTubular: 0.05; arc: 360"
+                                 hoverable grabbable stretchable draggable droppable clickable
+                                 static-body shadow>
+                        </a-mixin>
+                        <a-mixin id="plan" geometry="primitive: plane; side:double; height: 1.0; width: 1.0"
+                                 material="side: double" hoverable grabbable stretchable draggable droppable clickable
+                                 dynamic-body shadow>
+                        </a-mixin>
+                        <a-mixin id="cone" geometry="primitive: cone; radiusBottom: 0.5; radiusTop: 0.25"
+                                 hoverable grabbable stretchable draggable droppable clickable
+                                 dynamic-body shadow>
+                        </a-mixin>
+                        <a-mixin id="voxel"
+                                 gltf-model="#cb1"
+                                 intersection-spawn="event: click; mixin: voxel"
+                                 snap="offset: 0.5 0.5 0.5; snap: 1 1 1"
+                                 event-set__mouseenter="material.opacity: 0.7"
+                                 event-set__mouseleave="material.opacity: 1.0"
+                                 event-set__dragover-start="material.wireframe: true"
+                                 event-set__dragover-end="material.wireframe: false"></a-mixin>
+
+                        <a-mixin id="wire-ball"
+                                 gltf-model="#cb1"
+                                 intersection-spawn="event: click; mixin: voxel"
+                                 snap="offset: 0.5 0.5 0.5; snap: 1 1 1"></a-mixin>
+
+
+                        <a-mixin id="gglb" geometry="gltf-model: model;"
+                                 hoverable grabbable stretchable draggable droppable
+                                 dynamic-body shadow>
+                        </a-mixin>
+
+
+                        <a-mixin id="constraint_hinge_x" constraint="type: hinge;target:bodyx;axis:1 0 0;targetAxis:1 0 0;pivot:0 0 0;targetPivot:0 0 0"></a-mixin>
+                        <a-mixin id="constraint_hinge_y" constraint="type: hinge;target:bodyy;axis:0 1 0;targetAxis:0 1 0;pivot:0 0 0;targetPivot:0 0 0"></a-mixin>
+                        <a-mixin id="constraint_hinge_z" constraint="type: hinge;target:bodyz;axis:0 0 1;targetAxis:0 0 1;pivot:0 0 0;targetPivot:0 0 0"></a-mixin>
+                        <a-mixin id="constraint_distance" constraint="type: distance;pivot:0 0 0;targetPivot:0 0 0"></a-mixin>
+                        <a-mixin id="constraint_slider" constraint="type: slider;axis:0 1 0;targetAxis:0 1 0;pivot:0 0 0;targetPivot:0 0 0"></a-mixin>
+                        <a-mixin id="constraint_lock" constraint="type: lock;pivot:0 0 0;targetPivot:0 0 0"></a-mixin>
+                        <a-mixin id="constraint_pointTopoint_x" constraint="type: pointTopoint;axis:1 0 0;targetAxis:1 0 0;pivot:1 0 0;targetPivot:0 0 0"></a-mixin>
+                        <a-mixin id="constraint_pointTopoint_y" constraint="type: pointTopoint;axis:0 1 0;targetAxis:0 1 0;pivot:0 1 0;targetPivot:0 0 0"></a-mixin>
+                        <a-mixin id="constraint_pointTopoint_z" constraint="type: pointTopoint;axis:0 0 1;targetAxis:0 0 1;pivot:0 0 1;targetPivot:0 0 0"></a-mixin>
+
+                        <a-mixin id="weight1" mass="1.0"></a-mixin>
+                        <a-mixin id="weight2" mass="2.0"></a-mixin>
+                        <a-mixin id="weight4" mass="4.0"></a-mixin>
+                        <a-mixin id="weight8" mass="8.0"></a-mixin>
+                        <a-mixin id="weight16" mass="16.0"></a-mixin>
+                        <a-mixin id="weight32" mass="32.0"></a-mixin>
+
+                        <img id="im1" src="../images/boxx1.png" />
+                        <img id="im2" src="../images/Enginewo.png" />
+                        <img id="im3" src="../images/cadboxxstd.png" />
+                        <img id="im4" src="../images/posx.jpg" />
+                        <img id="im5" src="../images/posy.jpg" />
+                        <img id="im6" src="../images/posz.jpg" />
+                        <img id="im7" src="../images/negx.jpg" />
+                        <img id="im8" src="../images/negy.jpg" />
+                        <img id="im9" src="../images/negz.jpg" />
+
+
+                        <a-mixin id="hingeBottom1" gltf-model="#cb1" model-center="bottomAlign:true" position="0 0 0"></a-mixin>
+                        <a-mixin id="sliderBottom1" gltf-model="#cb1" model-center="bottomAlign:true" position="0 0 0"></a-mixin>
+                        <a-mixin id="lockBottom1" gltf-model="#cb1" model-center="bottomAlign:true" position="0 0 0"></a-mixin>
+                        <a-mixin id="pointBottom1" gltf-model="#cb1" model-center="bottomAlign:true" position="0 0 0"></a-mixin>
+                        <a-mixin id="rotxBottom1" gltf-model="#cb1" model-center="bottomAlign:true" position="0 0 0"></a-mixin>
+                        <a-mixin id="rotyBottom1" gltf-model="#cb1" model-center="bottomAlign:true" position="0 0 0"></a-mixin>
+                        <a-mixin id="rotzBottom1" gltf-model="#cb1" model-center="bottomAlign:true" position="0 0 0"></a-mixin>
+
+
+                        <a-mixin id="red" material="color: red"></a-mixin>
+                        <a-mixin id="blue" material="color: blue"></a-mixin>
+                        <a-mixin id="brown" material="color: brown"></a-mixin>
+                        <a-mixin id="green" material="color: green"></a-mixin>
+                        <a-mixin id="orange" material="color: orange"></a-mixin>
+                        <a-mixin id="yellow" material="color: yellow"></a-mixin>
+
+                        <!--
+        <a-mixin id="" geometry="gltf-model: model;" src="#prt1"></a-mixin>
+
+        <a-mixin id="" geometry="gltf-model: model;src:#prt0"></a-mixin>
+
+        <a-mixin id="" constraint="type: hinge;axis:0 1 0;targetAxis:0 1 0;pivot:0 0 0;targetPivot:0 0 0"></a-mixin>
+            -->
+
+                        <a-mixin id="trigger-box" geometry="primitive:box;width:4; depth:4; height:4; color:green; opacity:1"
+                                 class="clickable" event-set__enter="_event: mouseenter; color: #026fc9" event-set__leave="_event: mouseleave; color: #4CC3D9"
+                                 static-body></a-mixin>
+                        <a-mixin id="trigger" geometry="primitive:box;width:4; depth:4; height:4; color:green; opacity:1"
+                                 class="clickable" event-set__enter="_event: mouseenter; color: #026fc9" event-set__leave="_event: mouseleave; color: #4CC3D9"
+                                 static-body></a-mixin>
+
+                        <a-mixin id="hinge-bodya" gltf-model="#cb1" position="0 0 0" rotation="0 0 0" scale="1 1 1" dynamic-body click-impulse></a-mixin>
+                        <a-mixin id="hinge-bodyb" gltf-model="#ccyly" position="0 2.5 0" rotation="0 0 0" scale="2 1 2"
+                                 constraint="type:hinge;target:#bodya;axis:0 1 0;targetAxis:0 1 0;pivot:0 0 0;targetPivot:0 2.5 0"
+                                 dynamic-body click-impulse></a-mixin>
+                        <a-mixin id="hinge-bottom-bodya" gltf-model="#cbplane" position="0 0 0" rotation="0 0 0" scale="1 1 1" dynamic-body click-impulse></a-mixin>
+                        <a-mixin id="hinge-bottom-bodyb" gltf-model="#cb1" position="0 0 0" rotation="0 0 0" scale="1 1 1"
+                                 constraint="type:hinge;target:#bodyc;axis:0 1 0;targetAxis:0 1 0;pivot:0 0 0;targetPivot:0 2 0"
+                                 dynamic-body click-impulse></a-mixin>
+                        <a-mixin id="hinge-planes-bodya" gltf-model="#cbplane" position="0 0 0" rotation="0 0 0" scale="1 1 1" dynamic-body click-impulse></a-mixin>
+                        <a-mixin id="hinge-planes-bodyb" gltf-model="#cbplane" position="0 0 0" rotation="0 0 0" scale="1 1 1"
+                                 constraint="type:hinge;target:#bodye;axis:0 1 0;targetAxis:0 1 0;pivot:0 0 0;targetPivot:0 1 0"
+                                 dynamic-body click-impulse></a-mixin>
+
+                        <a-mixin id="p2p-planes-bodya" gltf-model="#cbplane" position="0 0 0" rotation="0 0 0" scale="1 1 1" dynamic-body click-impulse></a-mixin>
+                        <a-mixin id="p2p-planes-bodyb" gltf-model="#cbplane" position="0 0 0" rotation="0 0 0" scale="1 1 1"
+                                 constraint="type:pointTopoint;target:#bodye;axis:0 0 0;targetAxis:0 1 0;pivot:0 0 0;targetPivot:0 1 0"
+                                 dynamic-body click-impulse></a-mixin>
+
+                        <a-mixin id="p2p-bodya" gltf-model="#cb1" position="0 0 0" rotation="0 0 0" scale="1 1 1" dynamic-body click-impulse></a-mixin>
+                        <a-mixin id="p2p-bodyb" gltf-model="#ccyly" position="0 2.5 0" rotation="0 0 0" scale="2 2 2"
+                                 constraint="type:pointTopoint;target:#bodye;axis:0 0 0;targetAxis:0 0 0;pivot:0 0 0;targetPivot:0 -2 0"
+                                 dynamic-body click-impulse></a-mixin>
+
+                        <a-asset-item id="prt1" src="#bb021"></a-asset-item>
+                        <a-asset-item id="prt2" src="#prt02"></a-asset-item>
+                        <a-asset-item id="prt3" src="#prt03"></a-asset-item>
+                        <a-asset-item id="prt4" src="#prt04"></a-asset-item>
+                        <a-asset-item id="prt5" src="#prt05"></a-asset-item>
+                        <a-asset-item id="prt6" src="#prt06"></a-asset-item>
+                        <a-asset-item id="prt7" src="#prt07"></a-asset-item>
+                        <a-asset-item id="prt8" src="#prt08"></a-asset-item>
+                        <a-asset-item id="prt9" src="#prt09"></a-asset-item>
+
+                        <a-mixin id="trigger-box1" gltf-model="#cb1" scale="10 10 10"
+                                 class="clickable" constraint="type:hinge;target:#anchor;axis:0 0 0;targetAxis:0 1 0;pivot:0 0 0;targetPivot:0 1 0"
+                                 static-body click-impulse></a-mixin>
+                        <a-mixin id="trigger-box2" gltf-model="#ccylx" scale="10 10 10"
+                                 class="clickable" constraint="type:hinge;target:#anchor;axis:0 0 0;targetAxis:0 1 0;pivot:0 0 0;targetPivot:0 1 0"
+                                 static-body click-impulse></a-mixin>
+                        <a-mixin id="bigendx" gltf-model="#ccylx" scale="10 10 10"
+                                 class="clickable" constraint="type:hinge;target:#anchor;axis:0 0 0;targetAxis:1 0 0;pivot:0 0 0;targetPivot:1 0 0"
+                                 static-body click-impulse></a-mixin>
+                        <a-mixin id="trigger-box3" gltf-model="#ccyly" scale="10 10 10"
+                                 class="clickclass=" clickable" constraint="type:hinge;target:#anchor;axis:0 0 0;targetAxis:0 1 0;pivot:0 0 0;targetPivot:0 1 0"
+                                 static-body click-impulse></a-mixin>
+                        <a-mixin id="trigger-box4" gltf-model="#ccylz" scale="10 10 10"
+                                 class="clickable" constraint="type:hinge;target:#anchor;axis:0 0 0;targetAxis:0 1 0;pivot:0 0 0;targetPivot:0 1 0"
+                                 static-body click-impulse></a-mixin>
+                        <a-mixin id="trigger-box5" gltf-model="#glbdodd" scale="2 2 2"
+                                 class="clickable" constraint="type:hinge;target:#anchor;axis:0 0 0;targetAxis:0 1 0;pivot:0 0 0;targetPivot:0 1 0"
+                                 static-body click-impulse></a-mixin>
+                        <a-mixin id="trigger-box6" gltf-model="#glbcyll" scale="4 4 4"
+                                 class="clickable" constraint="type:hinge;target:#anchor;axis:0 0 0;targetAxis:0 1 0;pivot:0 0 0;targetPivot:0 1 0"
+                                 static-body click-impulse></a-mixin>
+                        <a-mixin id="rotxx" animation__rotation__xx="property: rotation; dir: forward; dur: 42000;
+                        repeat: indefinite; easing: linear; loop: true; to: 360 0 0"></a-mixin>
+                        <a-mixin id="rotyy" animation__rotation__yy="property: rotation; dir: forward; dur: 9000;
+                        repeat: indefinite; easing: linear; loop: true; to: 0 360 0"></a-mixin>
+                        <a-mixin id="rotzz" animation__rotation__zz="property: rotation; dir: forward; dur: 23000;
+                        repeat: indefinite; easing: linear; loop: true; to: 0 0 360"></a-mixin>
+                        <a-mixin id="rotxyz" animation__rotation__xyz="property: rotation; dir: forward; dur: 13000;
+                        repeat: indefinite; easing: linear; loop: true; to: 360 360 360"></a-mixin>
+
+                        <a-asset-item id="crank4cyl" src="#"></a-asset-item>
+                        <a-asset-item id="crank4cyl-we" src="#"></a-asset-item>
+
+                        <a-gltf-model id="airplane" src="#"></a-gltf-model>
+                        <a-gltf-model id="airplane2" src="#"></a-gltf-model>
+                        <a-gltf-model id="airplane3" src="#"></a-gltf-model>
+
+                        <a-mixin id="all-interactions"
+                                 hoverable grabbable stretchable draggable
+                                 event-set__hoveron="_event: hover-start; material.opacity: 0.7; transparent: true"
+                                 event-set__hoveroff="_event: hover-end; material.opacity: 1; transparent: false"
+                                 dynamic-body></a-mixin>
+
+                        <a-mixin id="grab-move"
+                                 hoverable grabbable draggable
+                                 event-set__hoveron="_event: hover-start; material.opacity: 0.7; transparent: true"
+                                 event-set__hoveroff="_event: hover-end; material.opacity: 1; transparent: false"
+                                 dynamic-body></a-mixin>
+
+                        <a-mixin id="physics-hands"
+                                 physics-collider phase-shift
+                                 collision-filter="collisionForces: false"
+                                 static-body="shape: sphere; sphereRadius: 0.02"
+                                 super-hands="colliderEvent: collisions;
+                              colliderEventProperty: els;
+                              colliderEndEvent: collisions;
+                              colliderEndEventProperty: clearedEls;"></a-mixin>
+
+	</a-assets>
+
+	<a-entity id="ground" gltf-model src="modeñs/ground.glb" position="0 0 0" static-body></a-entity>
 
         <a-entity id="planeboxxx" position="0 0 0" scale="1 1 1">
             <a-entity id="planeboxx" position="0 0 0">
@@ -474,18 +693,15 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
             </a-entity>
         </a-entity>
 
-<motion-reveal>
-  <h1>Animates in when scrolled into view</h1>
-</motion-reveal>
-	
-  <a-entity id="box1" geometry="primitive:box" material="color:#4cc3d9" position="-1 1 -4"></a-entity>
-  <a-entity id="box2" geometry="primitive:box" material="color:#ef2d5e" position="1 1 -4"></a-entity>
-  <a-plane rotation="-90 0 0" width="20" height="20" color="#777"></a-plane>
+<a-entity id="floor" gltf-model="models/ground.glb" position="0 0 0" rotation="0 0 0" scale="1 1 1" static-body ></a-entity>
+  <a-entity id="box1" geometry="primitive:box" material="color:#4cc3d9" position="-2 2 6" scale="2 2 2" dynamic-body click-impulse ></a-entity>
+ <a-entity id="box2" geometry="primitive:box" material="color:#ef2d5e" position="3 3 -5" scale="3 3 3" dynamic-body click-impulse ></a-entity>
+  <!--a-plane rotation="-90 0 0" width="30" height="30" color="#777" OPACITY="0.2"></a-plane-->
   <a-sky color="#65a9e8"></a-sky>
+  <a-entity camera position="0 5 10" target="0 0 0" look-controls wasd-controls ></a-entity>
+
+	 
 </a-scene>
-
-
-
 <script>
 function hideAllSubMenus(){
   document.querySelectorAll('.subMenu').forEach(function(menu){ menu.style.display='none'; });
