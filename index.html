@@ -701,10 +701,601 @@ function simulateStop() { /* STOP CODE HERE */ }
 
 </script>
 
-<!--
+<script>
+                function newcube() {
+                    const scene = document.querySelector("a-scene");
+                    const box = document.createElement("a-box");
+                    box.setAttribute("color", "blue");
+                    box.setAttribute("height", "2");
+                    box.setAttribute("width", "2");
+                    box.setAttribute("depth", "2");
+                    box.setAttribute("position", "0 0 0");
+                    scene.appendChild(box);
 
-we need some entity selectors here
--->
+                    render();
+                }
+
+            </script>
+            <script>
+                function newcyl() {
+                    const scene = document.querySelector("a-scene");
+                    const cylinder = document.createElement("a-cylinder");
+                    cylinder.setAttribute("color", "#FF9500");
+                    cylinder.setAttribute("height", "2");
+                    cylinder.setAttribute("radius", "0.5");
+                    cylinder.setAttribute("position", "0 0 0");
+                    scene.appendChild(cylinder);
+
+                    render();
+                }
+
+            </script>
+            <script>
+                function newtet() {
+                    const scene = document.querySelector("a-scene");
+                    const tetrahedron = document.createElement("a-tetrahedron");
+                    tetrahedron.setAttribute("color", "#FF9500");
+                    tetrahedron.setAttribute("radius", "0.5");
+                    tetrahedron.setAttribute("position", "0 0 0");
+                    scene.appendChild(tetrahedron);
+
+                    render();
+                }
+
+            </script>
+            <script>
+                function newline() {
+                    const scene = document.querySelector("a-scene");
+                    const line = document.createElement("a-line");
+                    line.setAttribute("color", "black");
+                    line.setAttribute("opacity", "1.0");
+                    line.setAttribute("points", "0 0 0, 0 10 0");
+                    scene.appendChild(line);
+
+                    render();
+                }
+
+            </script>
+            <script>
+                function newcircle() {
+                    const scene = document.querySelector("a-scene");
+                    const circle = document.createElement("a-circle");
+                    circle.setAttribute("color", "#FF9500");
+                    circle.setAttribute("radius", "0.5");
+                    circle.setAttribute("position", "0 0 0");
+                    scene.appendChild(circle);
+
+                    render();
+                }
+
+            </script>
+
+            <script>
+                function exportGLTF(input, options) {
+                    AFRAME.scenes[0].systems['gltf-exporter'].export(input, options);
+                }
+
+                document.getElementById('export-scene').addEventListener('click', function () {
+                    exportGLTF();
+                });
+
+                document.getElementById('export-scene-bin').addEventListener('click', function () {
+                    exportGLTF(undefined, { binary: true });
+                });
+
+                document.getElementById('export-redbxx').addEventListener('click', function () {
+                    exportGLTF(document.getElementById('redbxx'), { binary: true });
+                });
+
+                document.getElementById('export-redbyy').addEventListener('click', function () {
+                    exportGLTF(document.getElementById('redbyy'), { binary: true });
+                });
+
+                document.getElementById('export-redbzz').addEventListener('click', function () {
+                    exportGLTF(document.getElementById('redbzz'), { binary: true });
+                });
+
+                document.getElementById('export-ground').addEventListener('click', function () {
+                    exportGLTF(document.getElementById('ground'), { binary: true });
+                });
+
+                document.getElementById('export-two').addEventListener('click', function () {
+                    exportGLTF([document.getElementById('redbxx'), document.getElementById('redbyy')]);
+                });
+
+                document.getElementById('export-selector').addEventListener('click', function () {
+                    exportGLTF(document.querySelectorAll("[geometry='primitive: box']"));
+                });
+
+            </script>
+            <script>
+                function openNav() {
+                    document.getElementById("myNav").style.display = "block";
+                }
+
+                function closeAllNav() {
+                    document.getElementById("myNavh01").style.display = "none";
+                    document.getElementById("myNavh02").style.display = "none";
+                    document.getElementById("myNavh03").style.display = "none";
+                    document.getElementById("myNavh04").style.display = "none";
+                    document.getElementById("myNavh05").style.display = "none";
+
+                }
+            </script>
+            <script>
+                function myNavh1() {
+                    document.getElementById("myNavh01").style.display = "block";
+                    document.getElementById("myNavh02").style.display = "none";
+                    document.getElementById("myNavh03").style.display = "none";
+                    document.getElementById("myNavh04").style.display = "none";
+                    document.getElementById("myNavh05").style.display = "none";
+
+                }
+                function myNavh2() {
+                    document.getElementById("myNavh02").style.display = "block";
+                    document.getElementById("myNavh01").style.display = "none";
+                    document.getElementById("myNavh03").style.display = "none";
+                    document.getElementById("myNavh04").style.display = "none";
+                    document.getElementById("myNavh05").style.display = "none";
+
+                }
+                function myNavh3() {
+                    document.getElementById("myNavh03").style.display = "block";
+                    document.getElementById("myNavh02").style.display = "none";
+                    document.getElementById("myNavh01").style.display = "none";
+                    document.getElementById("myNavh04").style.display = "none";
+                    document.getElementById("myNavh05").style.display = "none";
+
+                }
+                function myNavh4() {
+                    document.getElementById("myNavh04").style.display = "block";
+                    document.getElementById("myNavh02").style.display = "none";
+                    document.getElementById("myNavh03").style.display = "none";
+                    document.getElementById("myNavh01").style.display = "none";
+                    document.getElementById("myNavh05").style.display = "none";
+
+                }
+                function myNavh5() {
+                    document.getElementById("myNavh05").style.display = "block";
+                    document.getElementById("myNavh02").style.display = "none";
+                    document.getElementById("myNavh03").style.display = "none";
+                    document.getElementById("myNavh04").style.display = "none";
+                    document.getElementById("myNavh01").style.display = "none";
+
+                }
+                function myNavh6() {
+                    document.getElementById("myNavh06").style.display = "block";
+                    document.getElementById("myNavh05").style.display = "none";
+                    document.getElementById("myNavh02").style.display = "none";
+                    document.getElementById("myNavh03").style.display = "none";
+                    document.getElementById("myNavh04").style.display = "none";
+                    document.getElementById("myNavh01").style.display = "none";
+
+                }
+
+
+            </script>
+            <script>
+                function con1() {
+                    document.getElementById("container").style.display = "block";
+                    document.getElementById("container2").style.display = "none";
+                    document.getElementById("container3").style.display = "none";
+                    document.getElementById("container4").style.display = "none";
+                    document.getElementById("container5").style.display = "none";
+                    document.getElementById("container6").style.display = "none";
+
+                }
+                function con2() {
+                    document.getElementById("container").style.display = "none";
+                    document.getElementById("container2").style.display = "block";
+                    document.getElementById("container3").style.display = "none";
+                    document.getElementById("container4").style.display = "none";
+                    document.getElementById("container5").style.display = "none";
+                    document.getElementById("container6").style.display = "none";
+
+                }
+                function con3() {
+                    document.getElementById("container").style.display = "none";
+                    document.getElementById("container3").style.display = "block";
+                    document.getElementById("container2").style.display = "none";
+                    document.getElementById("container4").style.display = "none";
+                    document.getElementById("container5").style.display = "none";
+                    document.getElementById("container6").style.display = "none";
+
+                }
+                function con4() {
+                    document.getElementById("container").style.display = "none";
+                    document.getElementById("container2").style.display = "none";
+                    document.getElementById("container3").style.display = "none";
+                    document.getElementById("container4").style.display = "block";
+                    document.getElementById("container5").style.display = "none";
+                    document.getElementById("container6").style.display = "none";
+
+                }
+                function con5() {
+                    document.getElementById("container").style.display = "none";
+                    document.getElementById("container2").style.display = "none";
+                    document.getElementById("container3").style.display = "none";
+                    document.getElementById("container4").style.display = "none";
+                    document.getElementById("container5").style.display = "block";
+                    document.getElementById("container6").style.display = "none";
+
+                }
+                function con6() {
+                    document.getElementById("container").style.display = "none";
+                    document.getElementById("container2").style.display = "none";
+                    document.getElementById("container3").style.display = "none";
+                    document.getElementById("container4").style.display = "none";
+                    document.getElementById("container5").style.display = "none";
+                    document.getElementById("container6").style.display = "block";
+
+                }
+
+
+            </script>
+            <script>
+                function myPartsdisplay() {
+                    document.getElementById("part01").style.display = "block";
+                    document.getElementById("part02").style.display = "block";
+                    document.getElementById("part03").style.display = "block";
+                    document.getElementById("part04").style.display = "block";
+                    document.getElementById("part05").style.display = "block";
+                    document.getElementById("part06").style.display = "block";
+                    document.getElementById("part07").style.display = "block";
+                    document.getElementById("part08").style.display = "block";
+                    document.getElementById("part09").style.display = "block";
+                    document.getElementById("part0").style.display = "block";
+
+                }
+                function myPart01() {
+                    document.getElementById("part01").style.display = "block";
+                }
+                function myPart02() {
+                    document.getElementById("part02").style.display = "block";
+                }
+                function myPart05() {
+                    document.getElementById("part03").style.display = "block";
+                }
+                function myPart04() {
+                    document.getElementById("part04").style.display = "block";
+                }
+                function myPart05() {
+                    document.getElementById("part05").style.display = "block";
+                }
+                function myPart06() {
+                    document.getElementById("part06").style.display = "block";
+                }
+                function myPart07() {
+                    document.getElementById("part07").style.display = "block";
+                }
+                function myPart08() {
+                    document.getElementById("part08").style.display = "block";
+                }
+                function myPart09() {
+                    document.getElementById("part09").style.display = "block";
+                }
+                function myPart0() {
+                    document.getElementById("part0").style.display = "block";
+                }
+
+
+            </script>
+
+            <script>
+                function cmm1() {
+                    var mainCameraEl = document.querySelector('#cam1');
+                    mainCameraEl.setAttribute('camera', 'active', true);
+
+                    var secondCameraEl = document.querySelector('#cam2');
+                    secondCameraEl.setAttribute('camera', 'active', false);
+                    var thirdCameraEl = document.querySelector('#cam3');
+                    thirdCameraEl.setAttribute('camera', 'active', false);
+                    var fourthCameraEl = document.querySelector('#cam4');
+                    fourthCameraEl.setAttribute('camera', 'active', false);
+                    var fifthCameraEl = document.querySelector('#cam5');
+                    fifthCameraEl.setAttribute('camera', 'active', false);
+                    var sixthCameraEl = document.querySelector('#cam6');
+                    sixthCameraEl.setAttribute('camera', 'active', false);
+                    var seventhCameraEl = document.querySelector('#cam7');
+                    seventhCameraEl.setAttribute('camera', 'active', false);
+                    var eigthCameraEl = document.querySelector('#cam8');
+                    eigthCameraEl.setAttribute('camera', 'active', false);
+                    var ninthCameraEl = document.querySelector('#cam9');
+                    ninthCameraEl.setAttribute('camera', 'active', false);
+                    var tenthCameraEl = document.querySelector('#cam10');
+                    tenthCameraEl.setAttribute('camera', 'active', false);
+                };
+
+                function cmm2() {//load
+                    var mainCameraEl = document.querySelector('#cam1');
+                    mainCameraEl.setAttribute('camera', 'active', false);
+
+                    var secondCameraEl = document.querySelector('#cam2');
+                    secondCameraEl.setAttribute('camera', 'active', true);
+                    var thirdCameraEl = document.querySelector('#cam3');
+                    thirdCameraEl.setAttribute('camera', 'active', false);
+                    var fourthCameraEl = document.querySelector('#cam4');
+                    fourthCameraEl.setAttribute('camera', 'active', false);
+                    var fifthCameraEl = document.querySelector('#cam5');
+                    fifthCameraEl.setAttribute('camera', 'active', false);
+                    var sixthCameraEl = document.querySelector('#cam6');
+                    sixthCameraEl.setAttribute('camera', 'active', false);
+                    var seventhCameraEl = document.querySelector('#cam7');
+                    seventhCameraEl.setAttribute('camera', 'active', false);
+                    var eigthCameraEl = document.querySelector('#cam8');
+                    eigthCameraEl.setAttribute('camera', 'active', false);
+                    var ninthCameraEl = document.querySelector('#cam9');
+                    ninthCameraEl.setAttribute('camera', 'active', false);
+                    var tenthCameraEl = document.querySelector('#cam10');
+                    tenthCameraEl.setAttribute('camera', 'active', false);
+                };
+
+                function cmm3() {
+                    var mainCameraEl = document.querySelector('#cam1');
+                    mainCameraEl.setAttribute('camera', 'active', false);
+
+                    var secondCameraEl = document.querySelector('#cam2');
+                    secondCameraEl.setAttribute('camera', 'active', false);
+                    var thirdCameraEl = document.querySelector('#cam3');
+                    thirdCameraEl.setAttribute('camera', 'active', true);
+                    var fourthCameraEl = document.querySelector('#cam4');
+                    fourthCameraEl.setAttribute('camera', 'active', false);
+                    var fifthCameraEl = document.querySelector('#cam5');
+                    fifthCameraEl.setAttribute('camera', 'active', trfalseue);
+                    var sixthCameraEl = document.querySelector('#cam6');
+                    sixthCameraEl.setAttribute('camera', 'active', false);
+                    var seventhCameraEl = document.querySelector('#cam7');
+                    seventhCameraEl.setAttribute('camera', 'active', false);
+                    var eigthCameraEl = document.querySelector('#cam8');
+                    eigthCameraEl.setAttribute('camera', 'active', false);
+                    var ninthCameraEl = document.querySelector('#cam9');
+                    ninthCameraEl.setAttribute('camera', 'active', false);
+                    var tenthCameraEl = document.querySelector('#cam10');
+                    tenthCameraEl.setAttribute('camera', 'active', false);
+                };
+
+                function cmm4() {
+                    var mainCameraEl = document.querySelector('#cam1');
+                    mainCameraEl.setAttribute('camera', 'active', false);
+
+                    var secondCameraEl = document.querySelector('#cam2');
+                    secondCameraEl.setAttribute('camera', 'active', false);
+                    var thirdCameraEl = document.querySelector('#cam3');
+                    thirdCameraEl.setAttribute('camera', 'active', false);
+                    var fourthCameraEl = document.querySelector('#cam4');
+                    fourthCameraEl.setAttribute('camera', 'active', true);
+                    var fifthCameraEl = document.querySelector('#cam5');
+                    fifthCameraEl.setAttribute('camera', 'active', false);
+                    var sixthCameraEl = document.querySelector('#cam6');
+                    sixthCameraEl.setAttribute('camera', 'active', false);
+                    var seventhCameraEl = document.querySelector('#cam7');
+                    seventhCameraEl.setAttribute('camera', 'active', false);
+                    var eigthCameraEl = document.querySelector('#cam8');
+                    eigthCameraEl.setAttribute('camera', 'active', false);
+                    var ninthCameraEl = document.querySelector('#cam9');
+                    ninthCameraEl.setAttribute('camera', 'active', false);
+                    var tenthCameraEl = document.querySelector('#cam10');
+                    tenthCameraEl.setAttribute('camera', 'active', false);
+                };
+
+                function cmm5() {
+                    var mainCameraEl = document.querySelector('#cam1');
+                    mainCameraEl.setAttribute('camera', 'active', false);
+
+                    var secondCameraEl = document.querySelector('#cam2');
+                    secondCameraEl.setAttribute('camera', 'active', false);
+                    var thirdCameraEl = document.querySelector('#cam3');
+                    thirdCameraEl.setAttribute('camera', 'active', false);
+                    var fourthCameraEl = document.querySelector('#cam4');
+                    fourthCameraEl.setAttribute('camera', 'active', false);
+                    var fifthCameraEl = document.querySelector('#cam5');
+                    fifthCameraEl.setAttribute('camera', 'active', true);
+                    var sixthCameraEl = document.querySelector('#cam6');
+                    sixthCameraEl.setAttribute('camera', 'active', false);
+                    var seventhCameraEl = document.querySelector('#cam7');
+                    seventhCameraEl.setAttribute('camera', 'active', false);
+                    var eigthCameraEl = document.querySelector('#cam8');
+                    eigthCameraEl.setAttribute('camera', 'active', false);
+                    var ninthCameraEl = document.querySelector('#cam9');
+                    ninthCameraEl.setAttribute('camera', 'active', false);
+                    var tenthCameraEl = document.querySelector('#cam10');
+                    tenthCameraEl.setAttribute('camera', 'active', false);
+                };
+
+                function cmm6() {
+                    var mainCameraEl = document.querySelector('#cam1');
+                    mainCameraEl.setAttribute('camera', 'active', false);
+
+                    var secondCameraEl = document.querySelector('#cam2');
+                    secondCameraEl.setAttribute('camera', 'active', false);
+                    var thirdCameraEl = document.querySelector('#cam3');
+                    thirdCameraEl.setAttribute('camera', 'active', false);
+                    var fourthCameraEl = document.querySelector('#cam4');
+                    fourthCameraEl.setAttribute('camera', 'active', false);
+                    var fifthCameraEl = document.querySelector('#cam5');
+                    fifthCameraEl.setAttribute('camera', 'active', false);
+                    var sixthCameraEl = document.querySelector('#cam6');
+                    sixthCameraEl.setAttribute('camera', 'active', true);
+                    var seventhCameraEl = document.querySelector('#cam7');
+                    seventhCameraEl.setAttribute('camera', 'active', false);
+                    var eigthCameraEl = document.querySelector('#cam8');
+                    eigthCameraEl.setAttribute('camera', 'active', false);
+                    var ninthCameraEl = document.querySelector('#cam9');
+                    ninthCameraEl.setAttribute('camera', 'active', false);
+                    var tenthCameraEl = document.querySelector('#cam10');
+                    tenthCameraEl.setAttribute('camera', 'active', false);
+                };
+
+                function cmm7() {
+                    var mainCameraEl = document.querySelector('#cam1');
+                    mainCameraEl.setAttribute('camera', 'active', false);
+
+                    var secondCameraEl = document.querySelector('#cam2');
+                    secondCameraEl.setAttribute('camera', 'active', false);
+                    var thirdCameraEl = document.querySelector('#cam3');
+                    thirdCameraEl.setAttribute('camera', 'active', false);
+                    var fourthCameraEl = document.querySelector('#cam4');
+                    fourthCameraEl.setAttribute('camera', 'active', false);
+                    var fifthCameraEl = document.querySelector('#cam5');
+                    fifthCameraEl.setAttribute('camera', 'active', false);
+                    var sixthCameraEl = document.querySelector('#cam6');
+                    sixthCameraEl.setAttribute('camera', 'active', false);
+                    var seventhCameraEl = document.querySelector('#cam7');
+                    seventhCameraEl.setAttribute('camera', 'active', true);
+                    var eigthCameraEl = document.querySelector('#cam8');
+                    eigthCameraEl.setAttribute('camera', 'active', false);
+                    var ninthCameraEl = document.querySelector('#cam9');
+                    ninthCameraEl.setAttribute('camera', 'active', false);
+                    var tenthCameraEl = document.querySelector('#cam10');
+                    tenthCameraEl.setAttribute('camera', 'active', false);
+                };
+
+                function cmm8() {
+                    var mainCameraEl = document.querySelector('#cam1');
+                    mainCameraEl.setAttribute('camera', 'active', false);
+
+                    var secondCameraEl = document.querySelector('#cam2');
+                    secondCameraEl.setAttribute('camera', 'active', false);
+                    var thirdCameraEl = document.querySelector('#cam3');
+                    thirdCameraEl.setAttribute('camera', 'active', false);
+                    var fourthCameraEl = document.querySelector('#cam4');
+                    fourthCameraEl.setAttribute('camera', 'active', false);
+                    var fifthCameraEl = document.querySelector('#cam5');
+                    fifthCameraEl.setAttribute('camera', 'active', false);
+                    var sixthCameraEl = document.querySelector('#cam6');
+                    sixthCameraEl.setAttribute('camera', 'active', false);
+                    var seventhCameraEl = document.querySelector('#cam7');
+                    seventhCameraEl.setAttribute('camera', 'active', false);
+                    var eigthCameraEl = document.querySelector('#cam8');
+                    eigthCameraEl.setAttribute('camera', 'active', true);
+                    var ninthCameraEl = document.querySelector('#cam9');
+                    ninthCameraEl.setAttribute('camera', 'active', false);
+                    var tenthCameraEl = document.querySelector('#cam10');
+                    tenthCameraEl.setAttribute('camera', 'active', false);
+                };
+
+                function cmm9() {
+                    var mainCameraEl = document.querySelector('#cam1');
+                    mainCameraEl.setAttribute('camera', 'active', false);
+
+                    var secondCameraEl = document.querySelector('#cam2');
+                    secondCameraEl.setAttribute('camera', 'active', false);
+                    var thirdCameraEl = document.querySelector('#cam3');
+                    thirdCameraEl.setAttribute('camera', 'active', false);
+                    var fourthCameraEl = document.querySelector('#cam4');
+                    fourthCameraEl.setAttribute('camera', 'active', false);
+                    var fifthCameraEl = document.querySelector('#cam5');
+                    fifthCameraEl.setAttribute('camera', 'active', false);
+                    var sixthCameraEl = document.querySelector('#cam6');
+                    sixthCameraEl.setAttribute('camera', 'active', false);
+                    var seventhCameraEl = document.querySelector('#cam7');
+                    seventhCameraEl.setAttribute('camera', 'active', false);
+                    var eigthCameraEl = document.querySelector('#cam8');
+                    eigthCameraEl.setAttribute('camera', 'active', false);
+                    var ninthCameraEl = document.querySelector('#cam9');
+                    ninthCameraEl.setAttribute('camera', 'active', true);
+                    var tenthCameraEl = document.querySelector('#cam10');
+                    tenthCameraEl.setAttribute('camera', 'active', false);
+                };
+
+                function cmm10() {
+                    var mainCameraEl = document.querySelector('#cam1');
+                    mainCameraEl.setAttribute('camera', 'active', false);
+
+                    var secondCameraEl = document.querySelector('#cam2');
+                    secondCameraEl.setAttribute('camera', 'active', false);
+                    var thirdCameraEl = document.querySelector('#cam3');
+                    thirdCameraEl.setAttribute('camera', 'active', false);
+                    var fourthCameraEl = document.querySelector('#cam4');
+                    fourthCameraEl.setAttribute('camera', 'active', false);
+                    var fifthCameraEl = document.querySelector('#cam5');
+                    fifthCameraEl.setAttribute('camera', 'active', false);
+                    var sixthCameraEl = document.querySelector('#cam6');
+                    sixthCameraEl.setAttribute('camera', 'active', false);
+                    var seventhCameraEl = document.querySelector('#cam7');
+                    seventhCameraEl.setAttribute('camera', 'active', false);
+                    var eigthCameraEl = document.querySelector('#cam8');
+                    eigthCameraEl.setAttribute('camera', 'active', false);
+                    var ninthCameraEl = document.querySelector('#cam9');
+                    ninthCameraEl.setAttribute('camera', 'active', false);
+                    var tenthCameraEl = document.querySelector('#cam10'); 0
+                    tenthCameraEl.setAttribute('camera', 'active', true);
+                };
+
+                /*to auto-enter-vr*/
+                function cmm11() {
+                    var scene = document.querySelector('a-scene');
+                    scene.enterVR();
+                };
+                /*opens help nav 01*/
+                function help01() {
+                    document.getElementById("myNavh1").style.display = "block";
+                };
+
+                function closehelp01() {
+                    document.getElementById("myNavh1").style.display = "none";
+                };
+                /*whatitdoes*/
+                function help02() {
+                    document.getElementById("myNavh2").style.display = "block";
+                };
+                /*whatitdoes*/
+                function closehelp02() {
+                    document.getElementById("myNavh2").style.display = "none";
+                };
+                /*whatitdoes*/
+                function xxzz() {
+
+                };
+                /*whatitdoes*/
+                function xxzz() {
+
+                };
+                /*whatitdoes*/
+                function xxzz() {
+
+                };
+                /*whatitdoes*/
+                function xxzz() {
+
+                };
+                /*whatitdoes*/
+                function xxzz() {
+
+                };
+                /*whatitdoes*/
+                function xxzz() {
+
+                };
+                /*whatitdoes*/
+                function xxzz() {
+
+                };
+                /*whatitdoes*/
+                function xxzz() {
+
+                };
+                /*whatitdoes*/
+                function xxzz() {
+
+                };
+                /*whatitdoes*/
+                function xxzz() {
+
+                };
+                /*whatitdoes*/
+                function xxzz() {
+
+                };
+                /*whatitdoes*/
+                function xxzz() {
+
+                };
+
+
+
+            </script>
+
 
 
 
