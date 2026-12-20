@@ -389,12 +389,219 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
         </a-entity>
 
 
-  <a-entity id="box1" geometry="primitive:box" material="color:#4cc3d9" position="-1 1 -4"></a-entity>
+  <!--a-entity id="box1" geometry="primitive:box" material="color:#4cc3d9" position="-1 1 -4"></a-entity>
   <a-entity id="box2" geometry="primitive:box" material="color:#ef2d5e" position="1 1 -4"></a-entity>
   <a-plane rotation="-90 0 0" width="20" height="20" color="#777"></a-plane>
   <a-sky color="#65a9e8"></a-sky>
-</a-scene>
+</a-scene-->
 
+<!--audio-->
+                <audio id="blip1" src="audio/321103__nsstudios__blip1.wav"></audio>
+                <audio id="blip2" src="audio/321104__nsstudios__blip2.wav"></audio>
+                <!--lighting-->
+
+                <a-light type="point" color="#94c6ff" position="0 0 0" intensity="1" light="intensity: 1" visible="true"></a-light>
+                <a-light type="directional" directionaltarget="0 0 0" color="#94c6ff" position="-16 16 16" intensity="1"></a-light>
+                <a-light type="directional" directionalTarget="0 0 0" color="#94c6ff" position="-16 -16 16" intensity="1"></a-light>
+                <a-light type="directional" directionalTarget="0 0 0" color="#94c6ff" position="16 -16 -16" intensity="1"></a-light>
+                <a-light type="directional" directionalTarget="0 0 0" color="#94c6ff" position="-16 16 16" intensity="1"></a-light>
+                <a-light type="directional" directionalTarget="0 0 0" color="#94c6ff" position="-16 -16 -16" intensity="1"></a-light>
+                <a-light type="directional" directionalTarget="0 0 0" color="#94c6ff" position="16 16 16" intensity="1"></a-light>
+
+                <a-light type="spot" color="#white" position="0 16 16" intensity="1"></a-light>
+                <a-light type="spot" color="#white" position="0 16 -16" intensity="1"></a-light>
+                <a-light type="spot" color="#white" position="16 16 16" intensity="1"></a-light>
+                <a-light type="spot" color="#white" position="-16 16 16" intensity="1"></a-light>
+                <a-light type="spot" color="#white" position="16 -16 16" intensity="1"></a-light>
+                <a-light type="spot" color="#white" position="16 0 16" intensity="1"></a-light>
+                <a-entity light="type: hemisphere; color: #white; groundColor: #3C3; intensity: 2"></a-entity>
+
+                <a-entity id="cam1" camera active="true" position="0 3 12">
+                    <a-camera look-controls wasd-controls></a-camera>
+                </a-entity><!--over-ridden by the touch-inspector camera-->
+
+                <a-entity camera id="cam2" active="false" look-controls wasd-controls position="0 5 15"
+                          capture-mouse
+                          raycaster cursor="rayOrigin:mouse"
+                          body="type: static; shape: sphere; sphereRadius: 0.001"
+                          super-hands="colliderEvent: raycaster-intersection;
+                             colliderEventProperty: els;
+                             colliderEndEvent:raycaster-intersection-cleared;
+                             colliderEndEventProperty: clearedEls;">
+                </a-entity>
+
+                <a-camera id="cam3" position="12 6 0" look-controls active="false">
+                    <a-cursor intersection-spawn="event: click; mixin: voxelccylx"></a-cursor>
+                </a-camera>
+                <a-camera id="cam4" position="0 12 0" look-controls active="false">
+                    <a-cursor intersection-spawn="event: click; mixin: voxelccylz"></a-cursor>
+                </a-camera>
+                <a-camera id="cam5" orbit-controls="target: 0 0 0; minDistance: 0.5; maxDistance: 18; initialPosition: 0 9 12" active="false">
+
+                </a-camera>
+                <a-camera id="cam6" position="12 6 0" touch-controls active="false">
+
+                </a-camera>
+                <!--camera id="cam7" position="-12 6 0" look-controls active="false">
+
+        </!--a-camera>
+        <a-camera id="cam8" position="0 6 12" camera orbit-controls="target: 0 0 0; minDistance: 0.5; maxDistance: 18; initialPosition: 0 5 7.5" active="true">
+
+        </a-camera>
+        <a-camera id="cam9" position="12 6 0" look-controls active="false">
+
+        </a-camera>
+
+        <a-entity id="cam10" active="false" camera universal-controls position="0 2 10" jump-ability kinematic-body>
+            <a-cursor></a-cursor>
+        </a-entity-->
+
+                <a-sky radius="50" color="lightblue"></a-sky>
+
+            </a-scene>
+            <script src="js/aframe-physics-system.min.js"></script>
+            <script>
+                document.querySelector('a-scene').addEventListener('loaded', function () {
+                    document.getElementById("myNavh06").style.display = "block";
+                })
+
+            </script>
+
+            <script>
+                function newassemblytemplate() {
+                    const bodie = document.querySelector("#part0");
+                    const connector1 = document.querySelector("#conn1")
+                    const limb = document.createElement("a-sphere");
+                    sphere.setAttribute("color", "#crimson");
+                    sphere.setAttribute("radius", "0.5");
+                    sphere.setAttribute("position", "-3 2 0");
+                    bodie.appendChild(limb);
+
+                    render();
+                }
+
+            </script>
+
+            <script type="text/javascript">
+                var mybutton01 = document.querySelector('#mybutton01');
+                mybutton01.addEventListener('pressed', function () {
+                    // do stuff here.
+                    document.getElementById("container").style.display = "block";
+                    document.getElementById("container2").style.display = "none";
+                    document.getElementById("container3").style.display = "none";
+                    document.getElementById("container4").style.display = "none";
+                    document.getElementById("container5").style.display = "none";
+                    document.getElementById("container6").style.display = "none";
+
+                });
+            </script>
+
+            <script type="text/javascript">
+                var mybutton02 = document.querySelector('#mybutton02');
+                mybutton02.addEventListener('pressed', function () {
+                    // do stuff here.
+                    document.getElementById("container2").style.display = "block";
+                    document.getElementById("container").style.display = "none";
+                    document.getElementById("container3").style.display = "none";
+                    document.getElementById("container4").style.display = "none";
+                    document.getElementById("container5").style.display = "none";
+                    document.getElementById("container6").style.display = "none";
+
+                });
+            </script>
+
+            <script type="text/javascript">
+                var mybutton03 = document.querySelector('#mybutton03');
+                mybutton03.addEventListener('pressed', function () {
+                    // do stuff here.
+                    document.getElementById("container").style.display = "none";
+                    document.getElementById("container2").style.display = "none";
+                    document.getElementById("container3").style.display = "block";
+                    document.getElementById("container4").style.display = "none";
+                    document.getElementById("container5").style.display = "none";
+                    document.getElementById("container6").style.display = "none";
+
+                });
+            </script>
+
+            <script type="text/javascript">
+                var mybutton04 = document.querySelector('#mybutton04');
+                mybutton04.addEventListener('pressed', function () {
+                    // do stuff here.
+                    document.getElementById("container").style.display = "none";
+                    document.getElementById("container2").style.display = "none";
+                    document.getElementById("container3").style.display = "none";
+                    document.getElementById("container4").style.display = "block";
+                    document.getElementById("container5").style.display = "none";
+                    document.getElementById("container6").style.display = "none";
+
+                });
+            </script>
+
+            <script type="text/javascript">
+                var mybutton05 = document.querySelector('#mybutton05');
+                mybutton05.addEventListener('pressed', function () {
+                    // do stuff here.
+                    document.getElementById("container").style.display = "none";
+                    document.getElementById("container2").style.display = "none";
+                    document.getElementById("container3").style.display = "none";
+                    document.getElementById("container4").style.display = "none";
+                    document.getElementById("container5").style.display = "block";
+                    document.getElementById("container6").style.display = "none";
+
+                });
+            </script>
+
+            <script type="text/javascript">
+                var mybutton06 = document.querySelector('#mybutton06');
+                mybutton06.addEventListener('pressed', function () {
+                    // do stuff here.
+                    document.getElementById("container").style.display = "none";
+                    document.getElementById("container2").style.display = "none";
+                    document.getElementById("container3").style.display = "none";
+                    document.getElementById("container4").style.display = "none";
+                    document.getElementById("container5").style.display = "none";
+                    document.getElementById("container6").style.display = "block";
+
+
+                });
+            </script>
+
+            <script type="text/javascript">
+                var mybutton07 = document.querySelector('#mybutton07');
+                mybutton07.addEventListener('pressed', function () {
+                    // do stuff here.
+                });
+            </script>
+
+            <script type="text/javascript">
+                var mybutton08 = document.querySelector('#mybutton08');
+                mybutton08.addEventListener('pressed', function () {
+                    // do stuff here.
+                });
+            </script>
+
+            <script type="text/javascript">
+                var mybutton09 = document.querySelector('#mybutton09');
+                mybutton09.addEventListener('pressed', function () {
+                    // do stuff here.
+                });
+            </script>
+
+
+            <script type="text/javascript">
+                var mybutton10 = document.querySelector('#mybutton10');
+                mybutton10.addEventListener('pressed', function () {
+                    // do stuff here.
+                });
+            </script>
+
+            <script type="text/javascript">
+                var mybutton11 = document.querySelector('#mybutton11');
+                mybutton11.addEventListener('pressed', function () {
+                    // do stuff here.
+                });
+            </script>
 
 
 <script>
